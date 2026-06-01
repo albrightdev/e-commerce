@@ -14,5 +14,9 @@ def create_app():
     # 2. Register Product Routes
     from app.routes.products import products_bp
     app.register_blueprint(products_bp, url_prefix='/api/products')
-    
+
+    # 3. Register M-Pesa Routes
+    from app.routes.mpesa import mpesa_bp
+    app.register_blueprint(mpesa_bp, url_prefix='/api/mpesa')
     return app
+
